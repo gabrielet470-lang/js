@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Calculadora IMC</h1>
+    <table border="1">
+        <tr style="background-color: aqua;">
+            <th>Peso</th>
+            <th>Resultado</th>
+        </tr>
+        <tr>
+            <td>Menor que 22</td>
+            <td>Baixo peso</td>
+        </tr>
+        <tr>
+            <td>Da 22 a 27</td>
+            <td>Normal</td>
+        </tr>
+        <tr>
+            <td>De 27 a 29,99</td>
+            <td>Sobrepeso</td>
+        </tr>
+        <tr>
+            <td>Maior que 30</td>
+            <td>obesidade</td>
+        </tr>
+    </table>
+    <br><br>
+
+    <label for="n1">peso</label>
+    <input type="number" nome="n1" id="n1">
+    <br><br>
+    <label for="n2">Altura</label>
+    <input type="number" nome="n2" id="n2">
+    <br>
+    <p>Seu Imc:</p>
+
+    <button onclick="CalcularMedia()">Resultado</button>
+    <script src="./exercicios.js"></script>
+</body>
+
+</html>
